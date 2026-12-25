@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html>
+
+    <!--
+        Page: Projects
+        Purpose: This page presents selected programming and web development
+        projects, including brief descriptions and the skills or technologies used.
+
+        SPECIAL ELEMENTS: 
+        Uses semantic HTML elements for page structure and an
+        HTML table to organize project information into columns and rows. 
+    -->
+
+    <head>
+        
+        <!--Character encoding -->
+        <meta charset="UTF-8">
+
+        <!--Allows the page to display properly on different screen sizes -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!--Page title displayed in the browser tab -->
+        <title>Projects — Artemisa Montoya</title>
+
+        <!--Author Information -->
+        <meta name="author" content="Artemisa Montoya">
+        
+        <!--Date created -->
+        <meta name="date-created" content="2026-12-20">
+
+        <!--Last updated -->
+        <meta name="last-updated" content="2026-12-21">
+
+        <!--Description of the webpage-->
+        <meta name="description" content="Explore selected web development and Python projects,
+        including project demonstrations, desciptions, and the skills and technologies used.">
+
+    </head>
+
+    <body style="font-family: Arial, sans-serif; font-size: 16px; color: #252a34; ">
+        
+        <!--
+            FONT AND COLOR CHOICE: 
+            Arial is used as the main font, with a dark text color on a white 
+            background for readability. 
+            Georgia is used for selected headings to create a visual contrast. 
+            Navy is used as an accent color. 
+        -->
+
+        <!--
+            HEADER: 
+            Contains the webpage name and identifies the header as the top of the page.
+        -->
+        <header id="top" style="display: flex; justify-content: space-between; align-items: center; background-color: navy; padding: 12px 20px;">
+            
+            <!--Portfolio title links back to the home page -->
+            <a href="index.html" style="text-decoration: none;">
+                <h5 style="font-family: Georgia, serif; color: antiquewhite; margin-left: 30px;">
+                Artemisa Montoya — Software Development Portfolio</h5>
+            </a>
+
+            <!--
+            Main navigation:
+            Groups links to all website pages so visitors can move between sections
+            using a consistent navigation menu. 
+            -->
+            <nav style="background-color: navy; padding: 12px;">
+                <ul style="list-style-type: none; margin: 0; padding: 0; text-align: center;">
+                    <li style="display: inline-block; margin: 0 15px;">
+                        <a href="index.html" style="color: antiquewhite; text-decoration: none;">Home</a></li>
+                    <li style="display: inline-block; margin: 0 15px;">
+                        <a href="projects.html" style="color: antiquewhite; text-decoration: none;">Projects</a></li>
+                    <li style="display: inline-block; margin: 0 15px;">
+                        <a href="experience.html" style="color: antiquewhite; text-decoration: none;">Experience</a></li>
+                    <li style="display: inline-block; margin: 0 15px;">
+                        <a href="about.html" style="color: antiquewhite; text-decoration: none;">About</a></li>
+                    <li style="display: inline-block; margin: 0 15px;">
+                        <a href="beyond.html" style="color: antiquewhite; text-decoration: none;">Beyond the Code</a></li>
+                    <li style="display: inline-block; margin: 0 15px;">
+                        <a href="contact.html" style="color: antiquewhite; text-decoration: none;">Contact</a></li>
+                </ul>
+            </nav>
+
+        </header>
+
+        <main>
+        <!--
+            Main Content:
+            Contains the primary information presented on the Projects page.
+        -->
+
+            <h1 style="font-family: Georgia, serif; color: navy; margin-left: 30px">Projects</h1>
+
+            <!-- Groups the projects table into a distinct section. Padding provides space around the table -->
+            <section style="padding: 15px;">
+
+                <!--
+                Project table: 
+                Organizes selected projects into three columns: project name, description, and skills/technologies.
+                The table width uses the available space, while border-collapse combines adjacent cell borders. The 
+                caption identifies the table, thead groups the column headings, and tbody groups the project entries.
+                Table Accessibility:
+                The caption identifies the table's purpose. Column and row headers help visitors
+                understand the relationship between the project information. 
+                -->
+                <table style="width: 100%; border-collapse: collapse;">
+                    <caption style="font-size: 15px;">What I've built and what I'm building now.</caption>
+
+                    <!--Table header: Identifies the information displayes in each column -->
+                    <thead>
+                        <tr>
+                            <th scope="col" style="border: 1px solid navy; padding: 10px;">Project</th>
+                            <th scope="col" style="border: 1px solid navy; padding: 10px;">Description</th>
+                            <th scope="col" style="border: 1px solid navy; padding: 10px;">Skills/Technologies</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                    <!--Project entry: Pet Shop Website -->
+                    <tr>
+                        <th scope="row" style="border: 1px solid navy; padding: 10px;">
+                            <a href="#pet-shop">Pet Shop Webpage</a></th>
+                        <td style="border: 1px solid navy; padding: 10px;">
+                            A simple website developed as part of my web development coursework.</td>
+                        <td style="border: 1px solid navy; padding: 10px;">HTML</td>
+                    </tr>
+
+                    <!--Project entry: Breakout -->
+                    <tr>
+                        <th scope="row"  style="border: 1px solid navy; padding: 10px;">
+                            <a href="#breakout">Breakout</a></th>
+                        <td style="border: 1px solid navy; padding: 10px;">
+                            A Breakout-style game built using Python and the Code in Place Canvas graphics library.</td>
+                        <td style="border: 1px solid navy; padding: 10px;">Python</td>
+                    </tr>
+                    
+                    <!--Project entry: Minesweeper -->
+                    <tr>
+                        <th scope="row" style="border: 1px solid navy; padding: 10px;">
+                            <a href="#minesweeper">Minesweeper</a></th>
+                        <td style="border: 1px solid navy; padding: 10px;">
+                            A Minesweeper-style game built using Python and the Code in Place Canvas graphics library.</td>
+                        <td style="border: 1px solid navy; padding: 10px;">Python</td>
+                    </tr>
+                </tbody>
+
+                </table>
+            </section>
+
+            <!--
+            Project Showcase:
+            Presents each project with media (where applicable) and a detailed explanation.
+            -->
+            <section style="padding-top: 15px;">
+                
+                <!--PROJECT 1: Pet Shop Website -->
+                <article id="pet-shop" style="display: flex; align-items: center; gap: 25px; padding: 20px;">
+
+                    <!--
+                    Left side: Project Video
+                    The video is a recording of my True Companio Pet Shop webpage. It allows
+                    visitors to see the project in use rather than relying only on a written 
+                    description. The recording is my own. 
+                    -->
+                    <div style="width: 35%;">
+                        <video controls style="width: 100%; height: 200px; object-fit: contain;">
+                            <source src="videos/pet-shop.mp4" type="video/mp4">
+                            Your browser does not support the video element. 
+                        </video>
+                    </div>
+
+                    <!--Right side: Project explanation -->
+                    <div style="width: 65%;">
+                        <h3>Pet Shop Webpage</h3>
+                        <p>
+                            True Companion Pet Shop is an HTML webpage developed as part of my web development
+                            coursework. It demontrates the use of basic HTML elements and structure.
+                        </p>
+                    </div>
+
+                </article>
+
+                <!--Project 2: Breakout -->
+                <article id="breakout" style="display: flex; align-items: center; gap: 25px; padding: 20px;">
+
+                    <!--
+                    Left side: Project Video 
+                    The video demonstrates the gameplay and some of the features implemented 
+                    using Python and the Code in Place Canvas graphics library. The recording is
+                    my own. 
+                    -->
+                    <div style="width: 35%;">
+                        <video controls style="width: 100%; height: 200px; object-fit: contain;">
+                            <source src="videos/breakout_demo.mp4" type="video/mp4">
+                            Your browser does not support the video element. 
+                        </video>
+                    </div>
+
+                    <!--Right side: Project explanation -->
+                    <div style="width: 65%;">
+                        <h3>Breakout</h3>
+                        <p>
+                            A Breakout-style game built using Python and the Code in Place Canvas graphics library. The game 
+                            includes a movable paddle controlled by the mouse, a bouncing ball with collision detection, and 
+                            a grid of bricks that disappear when hit. 
+                        </p>
+                    </div>
+                </article>
+
+                <!--Project 3: Minsweeper -->
+                <article id="minesweeper" style="display: flex; align-items: center; gap: 25px; padding: 20px;">
+
+                    <!--
+                    Left side: Project Video 
+                    The video demonstrates the gameplay and some of the features implemented 
+                    using Python that the Code in Place Canvas graphics library. The recording is
+                    my own. 
+                    -->
+                    <div style="width: 35%;">
+                        <video controls style="width: 100%; height: 200px; object-fit: contain;">
+                            <source src="videos/minesweeper.mp4" type="video/mp4">
+                            Your browser does not support the video element. 
+                        </video>
+                    </div>
+
+                    <!--Right side: Project explanation -->
+                    <div style="width: 65%;">
+                        <h3>Minesweeper</h3>
+                        <p>
+                            This Minesweeper game is a Python twist on a timeless classic, built using the 
+                            graphics module from Code in Place. It's a grid-based puzzle where logic and risk go 
+                            hand-in-hand, and it's fully interactive with a start screen, gameplay grid, and win/lose screens. 
+                        </p>
+                    </div>
+                </article>
+            </section>
+        </main>
+
+        <footer style="display: flex; justify-content: space-between; align-items: center; padding: 15px;">
+            <!--
+            Footer: 
+            Contains closing infromation for the website and a text link
+            that allows visitors to quickly return to the top of the page. 
+            Copyright information stays on the left, while the back to top 
+            link sits on the right. 
+            -->
+            <p style="margin: 0;"><small>&copy; 2026 Artemisa Montoya</small></p>
+
+            <a href="#top"><small>Back to Top ↑</small></a>
+        </footer>
+
+    </body>
+</html>

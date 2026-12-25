@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+
+    <!--
+        Page: About Me
+        Purpose: This page introduces me, shares my journey into software 
+        development, and describes the values that guide my learning. 
+
+        SPECIAL ELEMENTS: 
+        This page includes an image with text wrapping, different fonts and
+        colors, text-fromatting elements, and un onordered list. 
+    -->
+
+    <head>
+        
+        <!--Character encoding -->
+        <meta charset="UTF-8">
+
+        <!--Allows the page to display properly on different screen sizes -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!--Page title displayed in the browser tab -->
+        <title>About — Artemisa Montoya</title>
+
+        <!--Author Information -->
+        <meta name="author" content="Artemisa Montoya">
+        
+        <!--Date created -->
+        <meta name="date-created" content="2026-12-16">
+
+        <!--Last updated -->
+        <meta name="last-updated" content="2026-12-21">
+
+        <!--Description of the webpage-->
+        <meta name="description" content="Learn more about my background, interests,
+        and journey">
+
+    </head>
+
+    <body style="font-family: Arial, sans-serif; font-size: 16px; color: #252a34; ">
+        <!--
+            FONT AND COLOR CHOICE: 
+            Arial is used as the main font, with a dark text color on a white 
+            background for readability. 
+            Georgia is used for selected headings to create a visual contrast. 
+            Navy is used as an accent color. 
+        -->
+
+        <!--
+            HEADER: 
+            Contains the webpage name and identifies the header as the top of the page.
+            Portfolio title also links back to the home page.
+        -->
+        <header id="top" style="display: flex; justify-content: space-between; align-items: center; background-color: navy; padding: 12px 20px;">
+            <a href="index.html" style="text-decoration: none;">
+                <h5 style="font-family: Georgia, serif; color: antiquewhite; margin-left: 30px;">
+                Artemisa Montoya — Software Development Portfolio</h5>
+            </a>
+
+            <!--
+            Main navigation:
+            Groups links to all website pages so visitors can move between sections
+            using a consistent navigation menu. 
+            -->
+            <nav style="background-color: navy; padding: 12px;">
+                <ul style="list-style-type: none; margin: 0; padding: 0; text-align: center;">
+                    <li style="display: inline-block; margin: 0 15px;">
+                        <a href="index.html" style="color: antiquewhite; text-decoration: none;">Home</a></li>
+                    <li style="display: inline-block; margin: 0 15px;">
+                        <a href="projects.html" style="color: antiquewhite; text-decoration: none;">Projects</a></li>
+                    <li style="display: inline-block; margin: 0 15px;">
+                        <a href="experience.html" style="color: antiquewhite; text-decoration: none;">Experience</a></li>
+                    <li style="display: inline-block; margin: 0 15px;">
+                        <a href="about.html" style="color: antiquewhite; text-decoration: none;">About</a></li>
+                    <li style="display: inline-block; margin: 0 15px;">
+                        <a href="beyond.html" style="color: antiquewhite; text-decoration: none;">Beyond the Code</a></li>
+                    <li style="display: inline-block; margin: 0 15px;">
+                        <a href="contact.html" style="color: antiquewhite; text-decoration: none;">Contact</a></li>
+                </ul>
+            </nav>
+
+        </header>
+
+        <!--Main content of the webpage -->
+        <main>
+
+            <section>
+                <!--
+                    Section 1: Introduction
+                    This section introduces the person behind the website. 
+
+                    Image with text wrapping:
+                    The img element displays the profile picture. The float property positions
+                    it on the left so that surrounding text wraps around it. The height property 
+                    controls its displayed height, while margins add space beteen the image and 
+                    the text.
+                -->
+                
+                <h1 style="font-family: Georgia, serif; color: navy; margin-left: 30px">About</h1>
+            
+                <img 
+                    src="images/about_profile_picture.png"
+                    alt="Profile picture of a woman with a western hat."
+                    style="float: left; height: 400px; margin: 0px 20px 20px 30px;">
+
+
+                <p style="font-family: Georgia, serif; color: navy;">
+                    <strong>Hi, I'm Artemisa. I recently started learning software development.</strong></p>
+
+                <p style="margin-right: 30px;">
+                    I enjoy learning, creating, and exploring new ideas. I 
+                    have a variety of interests, and software development offers
+                    the opportunity to develop new skills and challenge myself.
+                </p>
+
+                <p style="margin-right: 30px;">
+                    My interest in technology has grown into an interest in software
+                    development, where I can combine <em>creativity and problem-solving.</em>
+                    I'm still learning and discovering new areas to explore.
+                </p>
+
+            <section style="margin-left: 30px;">
+
+                <!--
+                    Section 2: My Journey
+                    This section describes how my interests in programming and 
+                    technology have developed. 
+                -->
+
+                <h3 style="font-family: Georgia, serif; color: navy;">My Journey</h3>
+
+                <p style="margin-right: 30px;">
+                    My journey into software development has been shaped by 
+                    twists and turns. I began experimenting with programing 
+                    during the COVID shutdown, but life happened and I let it
+                    go to the back of my mind. 
+                </p>
+
+                <p style="margin-right: 30px;">
+                    A couple of years ago I stumbled into Code in Place, an 
+                    introductory programming class offered by Stanford in Python. 
+                    Taking this class rekindled my love for programming and finally
+                    pushed me to apply to a software development program. 
+                </p>
+
+            </section>
+
+            <!--Clears the floated image before the next section -->
+            <p style="clear: both;"></p>
+
+            <section>
+                <!--
+                    Section 3: Highlight Moments
+                    This section displays a few meaningful exoeriences and 
+                    milestones. Images are currently placeholders.
+                    
+                    The unordered list groups the highlights together, with no
+                    bullet points. Each list item contains an image and a short description.
+                    Each image also links to a longer description of the events on the beyond
+                    the code page. 
+                -->
+
+                <h2 style="font-family: Georgia, serif; color: navy; margin-left: 30px;">Highlights</h2>
+                
+                <ul style="list-style-type: none;">
+
+                    <li style="display: inline-block; padding-right: 20px;">
+                        <figure>
+                            <!--Opens the beyond the code page and automatically scrolls to the section
+                            related to the image.-->
+                            <a href="beyond.html#code-in-place">
+                                <img 
+                                    src="images/cip_2025.png"
+                                    alt="Picture representing Code in Place."
+                                    style="height: 200px; margin: 10px;">
+                            </a>
+                            <!--The caption remain regular, non-clickable text -->
+                                <figcaption>Code in Place (CIP) 2025.</figcaption>
+                        </figure>
+                    </li>
+
+                    <li style="display: inline-block; padding-right: 20px;">
+                        <figure>
+                            <a href="beyond.html#gcu">
+                                <img 
+                                    src="images/back_to_school.png"
+                                    alt="Image of books to represent going back to school."
+                                    style="height: 200px; margin: 10px;">
+                            </a>
+                            <!--The caption remain regular, non-clickable text -->
+                            <figcaption>Acceptance to GCU.</figcaption>
+                        </figure>
+                    </li>
+
+                    <li style="display: inline-block;">
+                        <figure>
+                            <a href="beyond.html#telegraph-rampage">
+                                <img 
+                                    src="images/telegraph_ram'page.png"
+                                    alt="Image of Telegraph race sticker."
+                                    style="height: 200px; margin: 10px;">
+                            <!--The caption remain regular, non-clickable text -->
+                            </a>
+                            <figcaption>Telegraph Ram'page.</figcaption>
+                        </figure>
+                    </li>
+                </ul>
+            </section>
+        </main>
+
+        <footer style="display: flex; justify-content: space-between; align-items: center; padding: 15px;">
+            <!--
+            Footer: 
+            Contains closing infromation for the website and a text link
+            that allows visitors to quickly return to the top of the page. 
+            Copyright information stays on the left, while the back to top 
+            link sits on the right. 
+            -->
+            <p style="margin: 0;"><small>&copy 2026 Artemisa Montoya</small></p>
+
+            <a href="#top"><small>Back to Top ↑</small></a>
+        </footer>
+    </body>
+
+</html>
